@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.1.8] - 2026-12-03
+
+### New Features
+- Added a "Show Select-All Button" setting (off by default); the select-all button at the table's top-right corner only appears while holding Cmd/Ctrl when it is enabled
+
+---
+
+## [1.1.7] - 2026-03-18
+
+### Improvements
+- The select-all button only appears when Cmd/Ctrl is pressed alone (not with Alt/Shift)
+- Clicking an unselected cell now also clears the selection
+
+---
+
 ## [1.1.6] - 2026-01-14
 
 ### Bug Fixes

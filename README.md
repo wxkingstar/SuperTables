@@ -133,6 +133,17 @@ SuperTables 支持多种语言：
 2. 访问 `chrome://extensions/`
 3. 点击 SuperTables 扩展卡片上的刷新按钮
 
+### Safari 版本
+`safari/` 目录是 Safari Web Extension 的 Xcode 工程（macOS / iOS），扩展代码与 Chrome 版共用仓库根目录的文件，编译时自动复制（Safari 不支持 offscreen API，会自动去掉相关权限）。
+
+1. 新建 `safari/Config/Local.xcconfig`（已被 git 忽略），填入你自己的 Bundle ID 和开发团队：
+   ```
+   SUPERTABLES_BUNDLE_ID = com.yourname.supertables
+   DEVELOPMENT_TEAM = ABCDE12345
+   ```
+2. 用 Xcode 打开 `safari/SuperTables.xcodeproj`，选择 `SuperTables (macOS)` scheme 运行
+3. 在 Safari 设置 → 扩展中启用 SuperTables
+
 ## 隐私声明
 
 SuperTables：

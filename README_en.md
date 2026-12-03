@@ -133,6 +133,17 @@ This creates a distributable zip file in the `dist/` folder.
 2. Go to `chrome://extensions/`
 3. Click the refresh button on the SuperTables extension card
 
+### Safari Version
+The `safari/` folder contains the Xcode project for the Safari Web Extension (macOS / iOS). It shares the extension code at the repository root with the Chrome version and copies it at build time (the offscreen permission is removed because Safari does not support it).
+
+1. Create `safari/Config/Local.xcconfig` (git-ignored) with your own bundle ID and team:
+   ```
+   SUPERTABLES_BUNDLE_ID = com.yourname.supertables
+   DEVELOPMENT_TEAM = ABCDE12345
+   ```
+2. Open `safari/SuperTables.xcodeproj` in Xcode and run the `SuperTables (macOS)` scheme
+3. Enable SuperTables in Safari Settings → Extensions
+
 ## Privacy
 
 SuperTables:

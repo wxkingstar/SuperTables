@@ -21,6 +21,7 @@
   const defaults = {
     columnIncludeHeader: false,
     copyKeepEmptyPlaceholders: false,
+    showSelectAllButton: false,
     statsPosition: 'left',
     shortcuts: {
       selectCell: { key: 'click', modifiers: ['cmd'] },
@@ -38,6 +39,7 @@
   const toast = document.getElementById('toast');
   const columnIncludeHeaderToggle = document.getElementById('columnIncludeHeader');
   const copyKeepEmptyPlaceholdersToggle = document.getElementById('copyKeepEmptyPlaceholders');
+  const showSelectAllButtonToggle = document.getElementById('showSelectAllButton');
   const statsPositionSelect = document.getElementById('statsPosition');
   const resetBtn = document.getElementById('reset-btn');
   const tabs = document.querySelectorAll('.tab');
@@ -331,6 +333,7 @@
   function updateUI() {
     columnIncludeHeaderToggle.checked = settings.columnIncludeHeader;
     copyKeepEmptyPlaceholdersToggle.checked = settings.copyKeepEmptyPlaceholders;
+    showSelectAllButtonToggle.checked = !!settings.showSelectAllButton;
     statsPositionSelect.value = settings.statsPosition || 'center';
     renderShortcuts();
   }
@@ -378,6 +381,12 @@
     // Copy keep empty placeholders toggle
     copyKeepEmptyPlaceholdersToggle.addEventListener('change', () => {
       settings.copyKeepEmptyPlaceholders = copyKeepEmptyPlaceholdersToggle.checked;
+      saveSettings();
+    });
+
+    // Show select-all button toggle
+    showSelectAllButtonToggle.addEventListener('change', () => {
+      settings.showSelectAllButton = showSelectAllButtonToggle.checked;
       saveSettings();
     });
 

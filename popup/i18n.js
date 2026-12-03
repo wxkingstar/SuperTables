@@ -31,6 +31,8 @@ const i18n = {
       sectionColumnSelection: 'Column Selection',
       includeHeader: 'Include Header Row',
       includeHeaderDesc: 'When selecting a column, include the header cells',
+      showSelectAll: 'Show Select-All Button',
+      showSelectAllDesc: "Show the select-all button at the table's top-right corner while holding Cmd/Ctrl",
 
       sectionCopy: 'Copy Settings',
       keepEmptyPlaceholders: 'Keep Empty Placeholders',
@@ -88,6 +90,8 @@ const i18n = {
       sectionColumnSelection: '列选择',
       includeHeader: '包含表头',
       includeHeaderDesc: '选择列时，同时选中表头单元格',
+      showSelectAll: '显示全选按钮',
+      showSelectAllDesc: '按住 Cmd/Ctrl 时，在表格右上角显示全选按钮',
 
       sectionCopy: '复制设置',
       keepEmptyPlaceholders: '保留空白占位',
@@ -145,6 +149,8 @@ const i18n = {
       sectionColumnSelection: '列選択',
       includeHeader: 'ヘッダーを含める',
       includeHeaderDesc: '列を選択する際、ヘッダーセルも含めます',
+      showSelectAll: '全選択ボタンを表示',
+      showSelectAllDesc: 'Cmd/Ctrl を押している間、表の右上に全選択ボタンを表示します',
 
       sectionCopy: 'コピー設定',
       keepEmptyPlaceholders: '空白プレースホルダーを保持',

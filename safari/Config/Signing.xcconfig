@@ -1,0 +1,10 @@
+// Signing defaults for open-source builds.
+// To build with your own identity, create Config/Local.xcconfig (git-ignored), e.g.:
+//
+//   SUPERTABLES_BUNDLE_ID = com.yourname.supertables
+//   DEVELOPMENT_TEAM = ABCDE12345
+//
+SUPERTABLES_BUNDLE_ID = com.example.supertables
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
