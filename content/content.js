@@ -128,6 +128,7 @@
    */
   function showSelectAllButton(table) {
     if (!selectAllButton || !table) return;
+    if (!settingsManager.get('showSelectAllButton')) return;
 
     currentHoveredTable = table;
 
@@ -981,6 +982,9 @@
 
     // Listen for settings changes
     settingsManager.onChange((newSettings) => {
+      if (!newSettings.showSelectAllButton) {
+        hideSelectAllButton();
+      }
       if (newSettings.statsPosition) {
         statsPanel.setPosition(newSettings.statsPosition);
       }

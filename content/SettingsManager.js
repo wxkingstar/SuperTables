@@ -12,6 +12,9 @@ class SettingsManager {
       // Copy settings: keep empty placeholders for non-contiguous selection
       copyKeepEmptyPlaceholders: false,
 
+      // Show select-all button when Cmd/Ctrl is pressed
+      showSelectAllButton: false,
+
       // Stats bar position: 'left', 'center', 'right'
       statsPosition: 'left',
 
@@ -58,6 +61,7 @@ class SettingsManager {
     return {
       columnIncludeHeader: stored.columnIncludeHeader ?? this.defaults.columnIncludeHeader,
       copyKeepEmptyPlaceholders: stored.copyKeepEmptyPlaceholders ?? this.defaults.copyKeepEmptyPlaceholders,
+      showSelectAllButton: stored.showSelectAllButton ?? this.defaults.showSelectAllButton,
       statsPosition: stored.statsPosition ?? this.defaults.statsPosition,
       shortcuts: {
         ...this.defaults.shortcuts,
