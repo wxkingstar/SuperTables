@@ -1,0 +1,1007 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03B60C102F000F2100F098A7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B60C0F2F000F2100F098A7 /* AppDelegate.swift */; };
+		03B60C122F000F2100F098A7 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B60C112F000F2100F098A7 /* SceneDelegate.swift */; };
+		03B60C152F000F2100F098A7 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C132F000F2100F098A7 /* LaunchScreen.storyboard */; };
+		03B60C182F000F2100F098A7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C162F000F2100F098A7 /* Main.storyboard */; };
+		03B60C212F000F2100F098A7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B60C202F000F2100F098A7 /* AppDelegate.swift */; };
+		03B60C242F000F2100F098A7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C222F000F2100F098A7 /* Main.storyboard */; };
+		03B60C2B2F000F2100F098A7 /* SuperTables Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 03B60C2A2F000F2100F098A7 /* SuperTables Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		03B60C352F000F2100F098A7 /* SuperTables Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 03B60C342F000F2100F098A7 /* SuperTables Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		03B60C3A2F000F2100F098A7 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 03B60BFF2F000F2000F098A7 /* Main.html */; };
+		03B60C3B2F000F2100F098A7 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 03B60BFF2F000F2000F098A7 /* Main.html */; };
+		03B60C3C2F000F2100F098A7 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C012F000F2000F098A7 /* Icon.png */; };
+		03B60C3D2F000F2100F098A7 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C012F000F2000F098A7 /* Icon.png */; };
+		03B60C3E2F000F2100F098A7 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C022F000F2000F098A7 /* Style.css */; };
+		03B60C3F2F000F2100F098A7 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C022F000F2000F098A7 /* Style.css */; };
+		03B60C402F000F2100F098A7 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C032F000F2000F098A7 /* Script.js */; };
+		03B60C412F000F2100F098A7 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C032F000F2000F098A7 /* Script.js */; };
+		03B60C422F000F2100F098A7 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B60C042F000F2000F098A7 /* ViewController.swift */; };
+		03B60C432F000F2100F098A7 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B60C042F000F2000F098A7 /* ViewController.swift */; };
+		03B60C442F000F2100F098A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C052F000F2100F098A7 /* Assets.xcassets */; };
+		03B60C452F000F2100F098A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 03B60C052F000F2100F098A7 /* Assets.xcassets */; };
+		03B60C462F000F2100F098A7 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B60C072F000F2100F098A7 /* SafariWebExtensionHandler.swift */; };
+		03B60C472F000F2100F098A7 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B60C072F000F2100F098A7 /* SafariWebExtensionHandler.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		03B60C2C2F000F2100F098A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 03B60BF92F000F2000F098A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 03B60C292F000F2100F098A7;
+			remoteInfo = "SuperTables Extension (iOS)";
+		};
+		03B60C362F000F2100F098A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 03B60BF92F000F2000F098A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 03B60C332F000F2100F098A7;
+			remoteInfo = "SuperTables Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		03B60C4D2F000F2100F098A7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				03B60C2B2F000F2100F098A7 /* SuperTables Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C542F000F2100F098A7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				03B60C352F000F2100F098A7 /* SuperTables Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03B60C002F000F2000F098A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		03B60C012F000F2000F098A7 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		03B60C022F000F2000F098A7 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		03B60C032F000F2000F098A7 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		03B60C042F000F2000F098A7 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		03B60C052F000F2100F098A7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		03B60C072F000F2100F098A7 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		03B60C0C2F000F2100F098A7 /* SuperTables.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SuperTables.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		03B60C0F2F000F2100F098A7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		03B60C112F000F2100F098A7 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		03B60C142F000F2100F098A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		03B60C172F000F2100F098A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		03B60C192F000F2100F098A7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		03B60C1E2F000F2100F098A7 /* SuperTables.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SuperTables.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		03B60C202F000F2100F098A7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		03B60C232F000F2100F098A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		03B60C252F000F2100F098A7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		03B60C2A2F000F2100F098A7 /* SuperTables Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SuperTables Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		03B60C2F2F000F2100F098A7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		03B60C342F000F2100F098A7 /* SuperTables Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SuperTables Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		03B60C392F000F2100F098A7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5A7E00000000000000000003 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		03B60C092F000F2100F098A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C1B2F000F2100F098A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C272F000F2100F098A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C312F000F2100F098A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03B60BF82F000F2000F098A7 = {
+			isa = PBXGroup;
+			children = (
+				03B60BFD2F000F2000F098A7 /* Shared (App) */,
+				03B60C062F000F2100F098A7 /* Shared (Extension) */,
+				03B60C0E2F000F2100F098A7 /* iOS (App) */,
+				03B60C1F2F000F2100F098A7 /* macOS (App) */,
+				03B60C2E2F000F2100F098A7 /* iOS (Extension) */,
+				03B60C382F000F2100F098A7 /* macOS (Extension) */,
+				5A7E00000000000000000004 /* Config */,
+				03B60C0D2F000F2100F098A7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5A7E00000000000000000004 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				5A7E00000000000000000003 /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		03B60BFD2F000F2000F098A7 /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				03B60C042F000F2000F098A7 /* ViewController.swift */,
+				03B60C052F000F2100F098A7 /* Assets.xcassets */,
+				03B60BFE2F000F2000F098A7 /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		03B60BFE2F000F2000F098A7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				03B60BFF2F000F2000F098A7 /* Main.html */,
+				03B60C012F000F2000F098A7 /* Icon.png */,
+				03B60C022F000F2000F098A7 /* Style.css */,
+				03B60C032F000F2000F098A7 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		03B60C062F000F2100F098A7 /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				03B60C072F000F2100F098A7 /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		03B60C0D2F000F2100F098A7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				03B60C0C2F000F2100F098A7 /* SuperTables.app */,
+				03B60C1E2F000F2100F098A7 /* SuperTables.app */,
+				03B60C2A2F000F2100F098A7 /* SuperTables Extension.appex */,
+				03B60C342F000F2100F098A7 /* SuperTables Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		03B60C0E2F000F2100F098A7 /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				03B60C0F2F000F2100F098A7 /* AppDelegate.swift */,
+				03B60C112F000F2100F098A7 /* SceneDelegate.swift */,
+				03B60C132F000F2100F098A7 /* LaunchScreen.storyboard */,
+				03B60C162F000F2100F098A7 /* Main.storyboard */,
+				03B60C192F000F2100F098A7 /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		03B60C1F2F000F2100F098A7 /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				03B60C202F000F2100F098A7 /* AppDelegate.swift */,
+				03B60C222F000F2100F098A7 /* Main.storyboard */,
+				03B60C252F000F2100F098A7 /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		03B60C2E2F000F2100F098A7 /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				03B60C2F2F000F2100F098A7 /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		03B60C382F000F2100F098A7 /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				03B60C392F000F2100F098A7 /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		03B60C0B2F000F2100F098A7 /* SuperTables (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03B60C4E2F000F2100F098A7 /* Build configuration list for PBXNativeTarget "SuperTables (iOS)" */;
+			buildPhases = (
+				03B60C082F000F2100F098A7 /* Sources */,
+				03B60C092F000F2100F098A7 /* Frameworks */,
+				03B60C0A2F000F2100F098A7 /* Resources */,
+				03B60C4D2F000F2100F098A7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				03B60C2D2F000F2100F098A7 /* PBXTargetDependency */,
+			);
+			name = "SuperTables (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "SuperTables (iOS)";
+			productReference = 03B60C0C2F000F2100F098A7 /* SuperTables.app */;
+			productType = "com.apple.product-type.application";
+		};
+		03B60C1D2F000F2100F098A7 /* SuperTables (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03B60C552F000F2100F098A7 /* Build configuration list for PBXNativeTarget "SuperTables (macOS)" */;
+			buildPhases = (
+				03B60C1A2F000F2100F098A7 /* Sources */,
+				03B60C1B2F000F2100F098A7 /* Frameworks */,
+				03B60C1C2F000F2100F098A7 /* Resources */,
+				03B60C542F000F2100F098A7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				03B60C372F000F2100F098A7 /* PBXTargetDependency */,
+			);
+			name = "SuperTables (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "SuperTables (macOS)";
+			productReference = 03B60C1E2F000F2100F098A7 /* SuperTables.app */;
+			productType = "com.apple.product-type.application";
+		};
+		03B60C292F000F2100F098A7 /* SuperTables Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03B60C4A2F000F2100F098A7 /* Build configuration list for PBXNativeTarget "SuperTables Extension (iOS)" */;
+			buildPhases = (
+				03B60C262F000F2100F098A7 /* Sources */,
+				03B60C272F000F2100F098A7 /* Frameworks */,
+				03B60C282F000F2100F098A7 /* Resources */,
+				5A7E00000000000000000001 /* Copy Extension Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SuperTables Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "SuperTables Extension (iOS)";
+			productReference = 03B60C2A2F000F2100F098A7 /* SuperTables Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		03B60C332F000F2100F098A7 /* SuperTables Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03B60C512F000F2100F098A7 /* Build configuration list for PBXNativeTarget "SuperTables Extension (macOS)" */;
+			buildPhases = (
+				03B60C302F000F2100F098A7 /* Sources */,
+				03B60C312F000F2100F098A7 /* Frameworks */,
+				03B60C322F000F2100F098A7 /* Resources */,
+				5A7E00000000000000000002 /* Copy Extension Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SuperTables Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "SuperTables Extension (macOS)";
+			productReference = 03B60C342F000F2100F098A7 /* SuperTables Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		03B60BF92F000F2000F098A7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					03B60C0B2F000F2100F098A7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					03B60C1D2F000F2100F098A7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					03B60C292F000F2100F098A7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					03B60C332F000F2100F098A7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 03B60BFC2F000F2000F098A7 /* Build configuration list for PBXProject "SuperTables" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 03B60BF82F000F2000F098A7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 03B60C0D2F000F2100F098A7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				03B60C0B2F000F2100F098A7 /* SuperTables (iOS) */,
+				03B60C1D2F000F2100F098A7 /* SuperTables (macOS) */,
+				03B60C292F000F2100F098A7 /* SuperTables Extension (iOS) */,
+				03B60C332F000F2100F098A7 /* SuperTables Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		03B60C0A2F000F2100F098A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03B60C3C2F000F2100F098A7 /* Icon.png in Resources */,
+				03B60C152F000F2100F098A7 /* LaunchScreen.storyboard in Resources */,
+				03B60C3A2F000F2100F098A7 /* Main.html in Resources */,
+				03B60C402F000F2100F098A7 /* Script.js in Resources */,
+				03B60C442F000F2100F098A7 /* Assets.xcassets in Resources */,
+				03B60C182F000F2100F098A7 /* Main.storyboard in Resources */,
+				03B60C3E2F000F2100F098A7 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C1C2F000F2100F098A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03B60C3D2F000F2100F098A7 /* Icon.png in Resources */,
+				03B60C3F2F000F2100F098A7 /* Style.css in Resources */,
+				03B60C242F000F2100F098A7 /* Main.storyboard in Resources */,
+				03B60C412F000F2100F098A7 /* Script.js in Resources */,
+				03B60C452F000F2100F098A7 /* Assets.xcassets in Resources */,
+				03B60C3B2F000F2100F098A7 /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C282F000F2100F098A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C322F000F2100F098A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		5A7E00000000000000000001 /* Copy Extension Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Extension Resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Copy the shared WebExtension code from the repo root (single source of truth).\n# Safari does not support the offscreen API, so offscreen files/permission are dropped.\nset -e\nSRC=\"${SRCROOT}/..\"\nDEST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"\nmkdir -p \"$DEST\"\nfor d in _locales background content icons popup; do\n  rsync -a --delete --exclude .DS_Store \"$SRC/$d\" \"$DEST/\"\ndone\nsed -E -e 's/\"offscreen\", //g' -e 's/, \"offscreen\"//g' \"$SRC/manifest.json\" > \"$DEST/manifest.json\"\n";
+		};
+		5A7E00000000000000000002 /* Copy Extension Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Extension Resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Copy the shared WebExtension code from the repo root (single source of truth).\n# Safari does not support the offscreen API, so offscreen files/permission are dropped.\nset -e\nSRC=\"${SRCROOT}/..\"\nDEST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"\nmkdir -p \"$DEST\"\nfor d in _locales background content icons popup; do\n  rsync -a --delete --exclude .DS_Store \"$SRC/$d\" \"$DEST/\"\ndone\nsed -E -e 's/\"offscreen\", //g' -e 's/, \"offscreen\"//g' \"$SRC/manifest.json\" > \"$DEST/manifest.json\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		03B60C082F000F2100F098A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03B60C422F000F2100F098A7 /* ViewController.swift in Sources */,
+				03B60C102F000F2100F098A7 /* AppDelegate.swift in Sources */,
+				03B60C122F000F2100F098A7 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C1A2F000F2100F098A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03B60C432F000F2100F098A7 /* ViewController.swift in Sources */,
+				03B60C212F000F2100F098A7 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C262F000F2100F098A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03B60C462F000F2100F098A7 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03B60C302F000F2100F098A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03B60C472F000F2100F098A7 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		03B60C2D2F000F2100F098A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 03B60C292F000F2100F098A7 /* SuperTables Extension (iOS) */;
+			targetProxy = 03B60C2C2F000F2100F098A7 /* PBXContainerItemProxy */;
+		};
+		03B60C372F000F2100F098A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 03B60C332F000F2100F098A7 /* SuperTables Extension (macOS) */;
+			targetProxy = 03B60C362F000F2100F098A7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		03B60BFF2F000F2000F098A7 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				03B60C002F000F2000F098A7 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		03B60C132F000F2100F098A7 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				03B60C142F000F2100F098A7 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		03B60C162F000F2100F098A7 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				03B60C172F000F2100F098A7 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		03B60C222F000F2100F098A7 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				03B60C232F000F2100F098A7 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		03B60C482F000F2100F098A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5A7E00000000000000000003 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		03B60C492F000F2100F098A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5A7E00000000000000000003 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		03B60C4B2F000F2100F098A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SuperTables Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.8;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUPERTABLES_BUNDLE_ID).Extension";
+				PRODUCT_NAME = "SuperTables Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		03B60C4C2F000F2100F098A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SuperTables Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.8;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUPERTABLES_BUNDLE_ID).Extension";
+				PRODUCT_NAME = "SuperTables Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		03B60C4F2F000F2100F098A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SuperTables;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.8;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUPERTABLES_BUNDLE_ID)";
+				PRODUCT_NAME = SuperTables;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		03B60C502F000F2100F098A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SuperTables;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.8;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUPERTABLES_BUNDLE_ID)";
+				PRODUCT_NAME = SuperTables;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		03B60C522F000F2100F098A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SuperTables Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.1.8;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUPERTABLES_BUNDLE_ID).Extension";
+				PRODUCT_NAME = "SuperTables Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		03B60C532F000F2100F098A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SuperTables Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.1.8;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUPERTABLES_BUNDLE_ID).Extension";
+				PRODUCT_NAME = "SuperTables Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		03B60C562F000F2100F098A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SuperTables;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.1.8;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUPERTABLES_BUNDLE_ID)";
+				PRODUCT_NAME = SuperTables;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		03B60C572F000F2100F098A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SuperTables;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.1.8;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SUPERTABLES_BUNDLE_ID)";
+				PRODUCT_NAME = SuperTables;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03B60BFC2F000F2000F098A7 /* Build configuration list for PBXProject "SuperTables" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03B60C482F000F2100F098A7 /* Debug */,
+				03B60C492F000F2100F098A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		03B60C4A2F000F2100F098A7 /* Build configuration list for PBXNativeTarget "SuperTables Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03B60C4B2F000F2100F098A7 /* Debug */,
+				03B60C4C2F000F2100F098A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		03B60C4E2F000F2100F098A7 /* Build configuration list for PBXNativeTarget "SuperTables (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03B60C4F2F000F2100F098A7 /* Debug */,
+				03B60C502F000F2100F098A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		03B60C512F000F2100F098A7 /* Build configuration list for PBXNativeTarget "SuperTables Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03B60C522F000F2100F098A7 /* Debug */,
+				03B60C532F000F2100F098A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		03B60C552F000F2100F098A7 /* Build configuration list for PBXNativeTarget "SuperTables (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03B60C562F000F2100F098A7 /* Debug */,
+				03B60C572F000F2100F098A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 03B60BF92F000F2000F098A7 /* Project object */;
+}

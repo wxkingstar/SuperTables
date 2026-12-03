@@ -133,6 +133,17 @@ SuperTables は複数の言語をサポートしています：
 2. `chrome://extensions/` にアクセス
 3. SuperTables 拡張機能カードの更新ボタンをクリック
 
+### Safari 版
+`safari/` フォルダには Safari Web Extension 用の Xcode プロジェクト（macOS / iOS）が含まれています。拡張機能のコードはリポジトリ直下のファイルを Chrome 版と共有し、ビルド時に自動でコピーされます（Safari は offscreen API に対応していないため、該当する権限は自動で除外されます）。
+
+1. `safari/Config/Local.xcconfig`（git 管理外）を作成し、自分の Bundle ID と開発チームを設定します：
+   ```
+   SUPERTABLES_BUNDLE_ID = com.yourname.supertables
+   DEVELOPMENT_TEAM = ABCDE12345
+   ```
+2. Xcode で `safari/SuperTables.xcodeproj` を開き、`SuperTables (macOS)` スキームを実行
+3. Safari の設定 → 拡張機能 で SuperTables を有効化
+
 ## プライバシー
 
 SuperTables は：

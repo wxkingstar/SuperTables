@@ -16,3 +16,7 @@ dist/
 
 # Temp files
 *.tmp
+
+# Xcode (Safari)
+xcuserdata/
+safari/Config/Local.xcconfig
