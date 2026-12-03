@@ -174,7 +174,9 @@
     isSelectionMode = mode !== null;
 
     // Show/hide select-all button based on cell selection mode
-    if (mode === 'cell' && hoveredCell) {
+    // Only show when Cmd/Ctrl is pressed alone (no Alt, no Shift)
+    const isCmdOnly = modifierState.cmd && !modifierState.alt && !modifierState.shift;
+    if (mode === 'cell' && isCmdOnly && hoveredCell) {
       const table = tableDetector.getTableFromCell(hoveredCell);
       if (table) {
         showSelectAllButton(table);
@@ -318,8 +320,8 @@
       if (cell !== hoveredCell) {
         hoveredCell = cell;
 
-        // Update select-all button position if in cell selection mode
-        if (isSelectionMode && cell) {
+        // Update select-all button position if Cmd/Ctrl is pressed alone
+        if (isSelectionMode && cell && modifierState.cmd && !modifierState.alt && !modifierState.shift) {
           const currentMode = getSelectionMode({
             metaKey: isMac ? modifierState.cmd : false,
             ctrlKey: isMac ? false : modifierState.cmd,
@@ -999,7 +1001,7 @@
       }
     });
 
-    // Clear selection on click outside tables (only when not in selection mode)
+    // Clear selection on click outside selected cells (only when not in selection mode)
     document.addEventListener('click', (e) => {
       // Skip if we're in selection mode or if this click was already handled
       if (isSelectionMode) return;
@@ -1009,7 +1011,8 @@
 
       if (selectionManager.getSelectionCount() > 0) {
         const cell = tableDetector.findCell(e.target);
-        if (!cell) {
+        // Clear if clicked outside table OR on an unselected cell
+        if (!cell || !selectionManager.isSelected(cell)) {
           selectionManager.clearSelection();
           anchorCell = null;
         }
