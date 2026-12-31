@@ -30,10 +30,17 @@ class StatsPanel {
     // Create shadow DOM for style isolation
     this.shadowRoot = this.container.attachShadow({ mode: 'closed' });
 
-    // Add styles
-    const style = document.createElement('style');
-    style.textContent = this._getStyles();
-    this.shadowRoot.appendChild(style);
+    // Add styles. Safari applies the page's CSP to injected <style> tags, so prefer
+    // adoptedStyleSheets (not subject to CSP); Safari < 16.4 falls back to <style>.
+    if ('adoptedStyleSheets' in this.shadowRoot) {
+      const sheet = new CSSStyleSheet();
+      sheet.replaceSync(this._getStyles());
+      this.shadowRoot.adoptedStyleSheets = [sheet];
+    } else {
+      const style = document.createElement('style');
+      style.textContent = this._getStyles();
+      this.shadowRoot.appendChild(style);
+    }
 
     // Create panel element
     this.panel = document.createElement('div');
